@@ -44,7 +44,7 @@ const Dashboard = ({ favorites, onRemove, onClearAll }) => {
 
         {/* NEW Stat 3: Quote of the Day */}
         <div className="stat-card quote-card">
-          <h4>Daily Inspiration</h4>
+          <h4>Daily Inspiration & Motivation</h4>
           <div className="quote-content">
             <p className="quote-text">"{quote.text}"</p>
             <p className="quote-author">— {quote.author}</p>
